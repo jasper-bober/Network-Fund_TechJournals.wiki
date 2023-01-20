@@ -11,6 +11,7 @@ ipconfig (/all)- gives information on the windows ip configuration and on the et
 No issues came up as a result of running the lab. 
 
 Questions:
+
  Ping the IP address of the person to your right or left. How are the results different from pinging Google?
 The main difference was the round trip times as it took longer to ping google.
  
