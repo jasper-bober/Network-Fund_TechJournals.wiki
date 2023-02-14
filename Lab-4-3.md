@@ -1,6 +1,7 @@
 With the lab, routers were introduced as traffic was analyzed with the simulation tool and configured with the router to learn how it works.
 
 Tips and Explanations:
+
 Use the fast forward button to speed the process of broadcasts and pings from other computers
 
 When on the configuration tab, multiple options to save "NVRAM" and other options
