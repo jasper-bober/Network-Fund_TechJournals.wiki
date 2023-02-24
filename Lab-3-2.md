@@ -13,3 +13,6 @@ I can't get this due to the workstation not showing the other side of the ping. 
 Why do you think they are different?
 Unsure of difference due to lack of seeing the other side of the ping. 
  
+arp broadcasts are meant to find MAC addresses from IP addresses when a ping is made with an IP address. 
+
+packets can be viewed with the help of Wireshark as the line of communication can be chosen and the type of broadcast being shown whether it be icmp or arp. 
